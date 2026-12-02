@@ -1,4 +1,4 @@
-# SoundCloud Likes Downloader
+# SoundCloud Downloader
 
 Простой батник для Windows, который скачивает треки из SoundCloud (лайки, профиль или плейлист) в mp3. При повторных запусках скачиваются только новые треки.
 
