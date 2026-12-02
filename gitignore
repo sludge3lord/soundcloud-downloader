@@ -1,0 +1,10 @@
+# downloaded music and archive
+Music/
+downloaded.txt
+*.mp3
+*.m4a
+
+# binaries (too large for GitHub, download separately)
+yt-dlp.exe
+ffmpeg.exe
+ffprobe.exe
